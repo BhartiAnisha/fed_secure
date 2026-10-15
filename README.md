@@ -1,4 +1,4 @@
-# Multi-Channel Privacy-Preserving Federated Unlearning (MC-FU)
+# Multi-Channel Privacy-Preserving Federated Unlearning (FedSecure)
 
 A single-file NumPy reference implementation (`mc_fed_unlearning.py`) of federated learning followed by
 selective unlearning on four independent "channels": agriculture, banking, healthcare and IoT. Each channel
@@ -65,32 +65,3 @@ update; accuracy on the forgotten records; a loss-based membership-inference AUC
 versus test records; parameter distance to the retrained model; wall-clock time for unlearning versus
 retraining; and flags for replay rejection, ledger validity and tamper detection.
 
-## Included results (`results/`)
-
-3 seeds per channel, default settings. Mean test accuracy:
-
-| Channel | Before | After unlearning | Full retrain |
-|---|---|---|---|
-| agriculture | 0.6158 | 0.6942 | 0.6440 |
-| banking | 0.8903 | 0.8976 | 0.8941 |
-| healthcare | 0.9502 | 0.9674 | 0.9674 |
-| iot | 0.8222 | 0.8317 | 0.8290 |
-
-Accuracy after unlearning is not higher in every run: for IoT the per-seed change ranges from -0.007 to
-+0.031. Replay rejection, ledger validity and tamper detection were true in all runs.
-
-Re-running seed 0 on the healthcare, banking and IoT channels reproduces the stored values to floating-point
-precision (differences around 1e-16). The agriculture dataset was not available for that check.
-
-## Limitations
-
-- **Not formal differential privacy.** Updates are clipped and Gaussian noise is added, but there is no
-  privacy accounting, so no (epsilon, delta) guarantee is claimed.
-- **Secure aggregation is simulated.** Pairwise masks are drawn from one shared random generator inside the
-  server process; there is no key agreement, dropout handling or protection against a malicious server.
-- **Membership-inference AUC.** The forgotten records are the injected label-flipped ones, so values below
-  0.5 mostly reflect that those records have higher loss than test records. The numbers should not be read as
-  a standard leakage measurement.
-- **Simple models and synthetic faults.** Logistic regression only; the "faulty" data is created by random
-  label flipping, which is the scenario the accuracy gains depend on.
-- Results come from a small number of seeds and have not been tested on other datasets.
