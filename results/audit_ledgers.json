@@ -1,0 +1,386 @@
+{
+ "agriculture-0": [
+  {
+   "request_id": "agriculture-req-0",
+   "client_id": "0",
+   "channel": "agriculture",
+   "model_version": "v1->v2",
+   "timestamp": 1792090773.3093476,
+   "info": {
+    "acc_before": 0.6079,
+    "acc_after": 0.6904,
+    "model_hash": "a30ad2aff33be5740b88fee858d2915f3c71837a4d6111b266100384bc3f5045"
+   },
+   "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "70f8f5280d17a32d666ffdace823a3f1981ddb750866fc1169938d4411600781",
+   "signature": "762eb2b363bbe0de035e30766c41712ccfcd0b052d7b5685f061984e2a6ba326d2bbd6cf3013e2a5c6772ebf1d38254c0da8d089c2fecf32378b72cc7e33d20c"
+  },
+  {
+   "request_id": "agriculture-req-1",
+   "client_id": "1",
+   "channel": "agriculture",
+   "model_version": "v1->v2",
+   "timestamp": 1792090773.3093476,
+   "info": {
+    "acc_before": 0.6079,
+    "acc_after": 0.6904,
+    "model_hash": "a30ad2aff33be5740b88fee858d2915f3c71837a4d6111b266100384bc3f5045"
+   },
+   "prev_hash": "70f8f5280d17a32d666ffdace823a3f1981ddb750866fc1169938d4411600781",
+   "hash": "c301017be826e2fcbbc952bc1cab650ca9f21a7d700b94fee9d11f9495c311b4",
+   "signature": "5e8bd5af6ebc037d51e6dfd9ff4f4aa837fbb8865d1eacb8b5e46c0ee4f90989aac7bd9543b7c7c8fdabb97053b772a3f106c011d4154f9887ceb25d96e90d0e"
+  }
+ ],
+ "agriculture-1": [
+  {
+   "request_id": "agriculture-req-0",
+   "client_id": "0",
+   "channel": "agriculture",
+   "model_version": "v1->v2",
+   "timestamp": 1792090783.2677546,
+   "info": {
+    "acc_before": 0.6228,
+    "acc_after": 0.7008,
+    "model_hash": "eb3655a9c4eb00ea3bebdbbca4a71f5e73c40ea76243521b73fae90ba3306d1d"
+   },
+   "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "596be4b846cb5640ea23c78ba3a04b145f8d7df951122601997e7c2b9747f2b0",
+   "signature": "a436607b5f14b8729f6361e5b185814b03a8552c41eeb1892526accee04db4d6c114c26ca8b7aab3f9826a17b6461a90aaa0ae7fa89ed2f24708ac421630a90c"
+  },
+  {
+   "request_id": "agriculture-req-1",
+   "client_id": "1",
+   "channel": "agriculture",
+   "model_version": "v1->v2",
+   "timestamp": 1792090783.2677546,
+   "info": {
+    "acc_before": 0.6228,
+    "acc_after": 0.7008,
+    "model_hash": "eb3655a9c4eb00ea3bebdbbca4a71f5e73c40ea76243521b73fae90ba3306d1d"
+   },
+   "prev_hash": "596be4b846cb5640ea23c78ba3a04b145f8d7df951122601997e7c2b9747f2b0",
+   "hash": "d19e89208393f1196fa6cb16d05820e1bcb822361081d3ba12767282b11eb8be",
+   "signature": "5ca0e64c14ebe4e0c9a4ba690f840e47240af809f6c6b88c90f7d6f07ab339a5e3e7b4663e71954c5d2c3c6f052e67f5389f9bd76856b168ff4b241b5c4ce408"
+  }
+ ],
+ "agriculture-2": [
+  {
+   "request_id": "agriculture-req-0",
+   "client_id": "0",
+   "channel": "agriculture",
+   "model_version": "v1->v2",
+   "timestamp": 1792090793.3382273,
+   "info": {
+    "acc_before": 0.6168,
+    "acc_after": 0.6913,
+    "model_hash": "524b9cd46cd22c2d1058e2c192afcab1eba9ca3e3609706a00ae7be453f6df94"
+   },
+   "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "ef421de3709c8245fa66a3d20dabe49dd6845198b46985c97149a7a87879c508",
+   "signature": "98c9976b2aa0a6b15967a21b0f44cd8a1351ead0b3ba58a0a0922f5c036751c46a76e111e543e0f9d0775f21bff3ff63fbcc9a384c5896ba118ba5a1cb358101"
+  },
+  {
+   "request_id": "agriculture-req-1",
+   "client_id": "1",
+   "channel": "agriculture",
+   "model_version": "v1->v2",
+   "timestamp": 1792090793.3382273,
+   "info": {
+    "acc_before": 0.6168,
+    "acc_after": 0.6913,
+    "model_hash": "524b9cd46cd22c2d1058e2c192afcab1eba9ca3e3609706a00ae7be453f6df94"
+   },
+   "prev_hash": "ef421de3709c8245fa66a3d20dabe49dd6845198b46985c97149a7a87879c508",
+   "hash": "0521b48cf2a62315503970d3a2e320e6e59ecebbdb1a505d435952cc17d2d3e6",
+   "signature": "a7010ce7a918dbf0def3eef508e204d3799a69251d4b42f8e29f4af09b473616510d4fb002f9ecffebf80d2d21153aa1e72176a6a14a04db27472e0dc74a550e"
+  }
+ ],
+ "banking-0": [
+  {
+   "request_id": "banking-req-0",
+   "client_id": "0",
+   "channel": "banking",
+   "model_version": "v1->v2",
+   "timestamp": 1792090793.578908,
+   "info": {
+    "acc_before": 0.8964601769911504,
+    "acc_after": 0.9035398230088496,
+    "model_hash": "2adacebf499198a4bce6a0bb2d09e01a9acc312a9502cad211e5a96ab90bc3b8"
+   },
+   "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "bc2a53ef701b27092215d0e8e4d584a8a2ef49f538a36ce849332a89605532f4",
+   "signature": "fdfa180ba209516838cbf5aee0007635cbda7b359639d0865ccb1caa55882118a071b1842912093e814fe4a6504f04e6d0f46eb9671891bcf6fdbc6ce4a12f0b"
+  },
+  {
+   "request_id": "banking-req-1",
+   "client_id": "1",
+   "channel": "banking",
+   "model_version": "v1->v2",
+   "timestamp": 1792090793.578908,
+   "info": {
+    "acc_before": 0.8964601769911504,
+    "acc_after": 0.9035398230088496,
+    "model_hash": "2adacebf499198a4bce6a0bb2d09e01a9acc312a9502cad211e5a96ab90bc3b8"
+   },
+   "prev_hash": "bc2a53ef701b27092215d0e8e4d584a8a2ef49f538a36ce849332a89605532f4",
+   "hash": "f94a858587c523c986592614c10c414e644d931fd3422cc17b81cb6e2298889e",
+   "signature": "b9cad60d660012c9373e65665715952e1aa22ad444e733e8fa2182e11a31548b7345acc99ef2a0eb4a5eae3024f7cf75dd135c2d12861878877e2bdd64980f0f"
+  }
+ ],
+ "banking-1": [
+  {
+   "request_id": "banking-req-0",
+   "client_id": "0",
+   "channel": "banking",
+   "model_version": "v1->v2",
+   "timestamp": 1792090793.7644014,
+   "info": {
+    "acc_before": 0.8858407079646018,
+    "acc_after": 0.8973451327433628,
+    "model_hash": "e8cbd2a99d5ba34c543d04c6c7a8325b6f7b8a67348ebe669e2f1be1404c0e3a"
+   },
+   "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "5ee552f8d6e92d7d93a65edb4d6b4b13851869dfe8dc3dd68ce0770bca71aa17",
+   "signature": "727f33e3382be82c193c839e7d259587ae085a0ce8af23c5375119e3554f4be845ef2d94b9f3f0d00189d22c92c6cec9731b642d28b2837c25262effcd3d9305"
+  },
+  {
+   "request_id": "banking-req-1",
+   "client_id": "1",
+   "channel": "banking",
+   "model_version": "v1->v2",
+   "timestamp": 1792090793.7644014,
+   "info": {
+    "acc_before": 0.8858407079646018,
+    "acc_after": 0.8973451327433628,
+    "model_hash": "e8cbd2a99d5ba34c543d04c6c7a8325b6f7b8a67348ebe669e2f1be1404c0e3a"
+   },
+   "prev_hash": "5ee552f8d6e92d7d93a65edb4d6b4b13851869dfe8dc3dd68ce0770bca71aa17",
+   "hash": "ed5d5a45cf638222fca22ce97edd770f96f7f72f2c82b8b9f341d7f5e4913d95",
+   "signature": "3eb2b2c05ebfdea2f5f25a61fe9ab602003fed28ef4a0b62171ff14e7691b913206448b46c64734bb336c8f6bd43079475022b1f5ad290cfa0023a45c8ffb104"
+  }
+ ],
+ "banking-2": [
+  {
+   "request_id": "banking-req-0",
+   "client_id": "0",
+   "channel": "banking",
+   "model_version": "v1->v2",
+   "timestamp": 1792090793.989434,
+   "info": {
+    "acc_before": 0.8884955752212389,
+    "acc_after": 0.8920353982300885,
+    "model_hash": "6fd67f3e6bbf245e11a761bcaa32232c6fee0d900a6a6315a34c2a5449654f03"
+   },
+   "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "04e26cc4bafbd57b7445f6b8f8113d17c75ddcf6528ee460dd916e3564caed7f",
+   "signature": "4984fcec90db5fb754fe2004e7d7df083d87fa6bdf0b66e82209cdf0a25e631fb04ba5759ef90898a566e7efa4ab0801b7749ce8f40901584a68e43944230e0f"
+  },
+  {
+   "request_id": "banking-req-1",
+   "client_id": "1",
+   "channel": "banking",
+   "model_version": "v1->v2",
+   "timestamp": 1792090793.989434,
+   "info": {
+    "acc_before": 0.8884955752212389,
+    "acc_after": 0.8920353982300885,
+    "model_hash": "6fd67f3e6bbf245e11a761bcaa32232c6fee0d900a6a6315a34c2a5449654f03"
+   },
+   "prev_hash": "04e26cc4bafbd57b7445f6b8f8113d17c75ddcf6528ee460dd916e3564caed7f",
+   "hash": "3203fc5524e6095a91558820967e1cfda3cc7d939c44c70066060fc04acd0d1a",
+   "signature": "d59f0d2331ceda0c574d1b1c8fbd5ff608451abed9c58e9ed778f3172f3eb5b93f46506ca24f8232803c19b127ccfd808d9562e6a68c2f8591400b116614810f"
+  }
+ ],
+ "healthcare-0": [
+  {
+   "request_id": "healthcare-req-0",
+   "client_id": "0",
+   "channel": "healthcare",
+   "model_version": "v1->v2",
+   "timestamp": 1792090794.1507683,
+   "info": {
+    "acc_before": 0.9425287356321839,
+    "acc_after": 0.9655172413793104,
+    "model_hash": "aef96203459ba316574af34ff888cfd579a91d8be714f1441d930934f7127f4c"
+   },
+   "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "b281eaf2a96d36e0920b84ab23810d6b4a369eb243a3202fade8e7b3a6936901",
+   "signature": "72c0e7f7f1486f2bb5033114c82864f3004da599f0d7633c330c52d96aec10259656fc0650859c7c8143eb7eae64dc364f6422d25131af62f232230053784204"
+  },
+  {
+   "request_id": "healthcare-req-1",
+   "client_id": "1",
+   "channel": "healthcare",
+   "model_version": "v1->v2",
+   "timestamp": 1792090794.1507683,
+   "info": {
+    "acc_before": 0.9425287356321839,
+    "acc_after": 0.9655172413793104,
+    "model_hash": "aef96203459ba316574af34ff888cfd579a91d8be714f1441d930934f7127f4c"
+   },
+   "prev_hash": "b281eaf2a96d36e0920b84ab23810d6b4a369eb243a3202fade8e7b3a6936901",
+   "hash": "600e9b71a1b965b358163027fb5fd3f7c89d9e8462e31e4b48a2a8e46566446a",
+   "signature": "c91972ebdfefc8add277da9a152582bde3e6d79d6622c2bb470fa1d28325e4cbe36504d7fa2dcd1fa0fb5d3f2926a15e080d556cda9903f0d578d592db181b03"
+  }
+ ],
+ "healthcare-1": [
+  {
+   "request_id": "healthcare-req-0",
+   "client_id": "0",
+   "channel": "healthcare",
+   "model_version": "v1->v2",
+   "timestamp": 1792090794.2323627,
+   "info": {
+    "acc_before": 0.9540229885057471,
+    "acc_after": 0.9712643678160919,
+    "model_hash": "d45edc31b9273ad0a9dfe854a48944dc063f4ef5b1e606488ada5a47e9566271"
+   },
+   "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "5cc90ebafc37bef950b1741f80e903cb8a2526ce10288e6a81eeaabc1784e5fb",
+   "signature": "114621931bcbc52fff9a3e35fc4dd3da5800c336f2838091c1791f221b42ae2430371779e543a3e094473edb0b71a1d8510c5d2f6b7bc015e7a92e0b66750302"
+  },
+  {
+   "request_id": "healthcare-req-1",
+   "client_id": "1",
+   "channel": "healthcare",
+   "model_version": "v1->v2",
+   "timestamp": 1792090794.2323627,
+   "info": {
+    "acc_before": 0.9540229885057471,
+    "acc_after": 0.9712643678160919,
+    "model_hash": "d45edc31b9273ad0a9dfe854a48944dc063f4ef5b1e606488ada5a47e9566271"
+   },
+   "prev_hash": "5cc90ebafc37bef950b1741f80e903cb8a2526ce10288e6a81eeaabc1784e5fb",
+   "hash": "814f7de797a3030f9b93d7a109cf8302a347304276815b9c78f06dfd6a216eb4",
+   "signature": "fc795a00108b13cb6274feade3f13f333009a2591b520fd2505643c48fbc41d5d444db0432f6ce486ae1fa42b61bb53bdf0fc99dacda39dfb7fda53f47f95101"
+  }
+ ],
+ "healthcare-2": [
+  {
+   "request_id": "healthcare-req-0",
+   "client_id": "0",
+   "channel": "healthcare",
+   "model_version": "v1->v2",
+   "timestamp": 1792090794.3123167,
+   "info": {
+    "acc_before": 0.9540229885057471,
+    "acc_after": 0.9655172413793104,
+    "model_hash": "7ffeff79ed20bd9ea3fd762a39ac8c83e64378683b1b2659ec714b720f314be2"
+   },
+   "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "e734fde934f24878dbe735b353d370c22541d72d97459d70bff0f89240b8e959",
+   "signature": "f61d17ec620cb73a135e60fc258d35622e31e91dccaabfc5cec527ff4922f56cb89882c3858094dc013dd82d3068eaafc91dfa35545c9dabdf95ce70eb70c105"
+  },
+  {
+   "request_id": "healthcare-req-1",
+   "client_id": "1",
+   "channel": "healthcare",
+   "model_version": "v1->v2",
+   "timestamp": 1792090794.3123167,
+   "info": {
+    "acc_before": 0.9540229885057471,
+    "acc_after": 0.9655172413793104,
+    "model_hash": "7ffeff79ed20bd9ea3fd762a39ac8c83e64378683b1b2659ec714b720f314be2"
+   },
+   "prev_hash": "e734fde934f24878dbe735b353d370c22541d72d97459d70bff0f89240b8e959",
+   "hash": "2dbcc9278b0adb46388fb9f7660eed2f1ba2d99c3375b686c260e542ad07a465",
+   "signature": "ed37ec5eb2874b94e338c1e0db80cd98224f6409157736f44e6120ab56af869d3c29574c1cc5a5351a797c23d41ee8b0024b2138f306c0ce9082084bd9769b0e"
+  }
+ ],
+ "iot-0": [
+  {
+   "request_id": "iot-req-0",
+   "client_id": "0",
+   "channel": "iot",
+   "model_version": "v1->v2",
+   "timestamp": 1792090795.8061485,
+   "info": {
+    "acc_before": 0.8376705872710135,
+    "acc_after": 0.8306216958321381,
+    "model_hash": "0de2bc8430bf25aaf3c3ab79e955478627eb85ddf3df76d67284f0912f0cbd3d"
+   },
+   "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "ce4afef681a7e502ba7e2429c5074f43b93499a923d19a742d7cef7f9b2f6545",
+   "signature": "eb73c0ac54f63f02597f77c1bf6c1acf98b669bc229dcc12ba46ed5c7e2ab0c50d596cc29c5985795117a39804d8f40468cb62dea4c03780f375895eb3bbb006"
+  },
+  {
+   "request_id": "iot-req-1",
+   "client_id": "1",
+   "channel": "iot",
+   "model_version": "v1->v2",
+   "timestamp": 1792090795.8061485,
+   "info": {
+    "acc_before": 0.8376705872710135,
+    "acc_after": 0.8306216958321381,
+    "model_hash": "0de2bc8430bf25aaf3c3ab79e955478627eb85ddf3df76d67284f0912f0cbd3d"
+   },
+   "prev_hash": "ce4afef681a7e502ba7e2429c5074f43b93499a923d19a742d7cef7f9b2f6545",
+   "hash": "f063fc77f7d4c6375346124ed51320df16eab98ad1f93e0e698ea1c026e06aa3",
+   "signature": "41c249197a4e3f7bbd82d2e265274c08df7d4b9acae8379941dc0a235dbdac1096840fa161b1ffaafa402407753b9049aa71a2f6c1222a6b53a9f6d8540ef004"
+  }
+ ],
+ "iot-1": [
+  {
+   "request_id": "iot-req-0",
+   "client_id": "0",
+   "channel": "iot",
+   "model_version": "v1->v2",
+   "timestamp": 1792090797.2806413,
+   "info": {
+    "acc_before": 0.8263185935002664,
+    "acc_after": 0.8306626777591082,
+    "model_hash": "0ec8cb9640727df0c6e2a33a569ef54a95e62d5ff980fa0eef800f0b63cd1525"
+   },
+   "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "724824b59f63dd82868a014337b6b8f377e641b42feb0aff781d5c42ee34adb2",
+   "signature": "95e5aa5d8532aaae8d58526f29ba2d344519c1bac19d86a9f0f5d8dcd0b12c453b8609da61cad2ee78aadb5ee16be307386053986b7fb08c76e9531d14f37e01"
+  },
+  {
+   "request_id": "iot-req-1",
+   "client_id": "1",
+   "channel": "iot",
+   "model_version": "v1->v2",
+   "timestamp": 1792090797.2806413,
+   "info": {
+    "acc_before": 0.8263185935002664,
+    "acc_after": 0.8306626777591082,
+    "model_hash": "0ec8cb9640727df0c6e2a33a569ef54a95e62d5ff980fa0eef800f0b63cd1525"
+   },
+   "prev_hash": "724824b59f63dd82868a014337b6b8f377e641b42feb0aff781d5c42ee34adb2",
+   "hash": "0b7b5c4a0ae67335470ca3edc26720d48027159629bea152e5c2e47d66b26764",
+   "signature": "c259a432464a6109aed7f63919df19ad7a7285a4f6a5fd5a9417344ad1c3aa0a22b585113a0a9870d0c04f6e4fa10b9a93bc43ffb57ea0872020b590be2dbd0c"
+  }
+ ],
+ "iot-2": [
+  {
+   "request_id": "iot-req-0",
+   "client_id": "0",
+   "channel": "iot",
+   "model_version": "v1->v2",
+   "timestamp": 1792090798.696769,
+   "info": {
+    "acc_before": 0.8027130035654276,
+    "acc_after": 0.8337363222818737,
+    "model_hash": "a5965791baf65b061f017c2424583ef580c5707e2e2d67313ce5f61dccd36388"
+   },
+   "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "c1a4b55d7481b2f7032d3d9b202adb69e4b67f2c78b9ec203057b3b9d016c2e1",
+   "signature": "c79883900c1fc2251f3e2c244642b890597e3a96d0c00a997a5f7b8eb95795a9319471478b1ed1b5e92ab82c6a7f898cabf171ab2d417cce96e3753435323d02"
+  },
+  {
+   "request_id": "iot-req-1",
+   "client_id": "1",
+   "channel": "iot",
+   "model_version": "v1->v2",
+   "timestamp": 1792090798.696769,
+   "info": {
+    "acc_before": 0.8027130035654276,
+    "acc_after": 0.8337363222818737,
+    "model_hash": "a5965791baf65b061f017c2424583ef580c5707e2e2d67313ce5f61dccd36388"
+   },
+   "prev_hash": "c1a4b55d7481b2f7032d3d9b202adb69e4b67f2c78b9ec203057b3b9d016c2e1",
+   "hash": "cefa22f6c056bc1efad96d6538b26ff9ba6db9362a8503915c5bee34ba65ad49",
+   "signature": "e3793a77e58524da5c07558efcf4dfff64cae77f5fda432ddcf8acbe01e41c35f60ae518347d4d527cd317e45c0ea6e8e63e9f5b15b4d4635f769ab1d2614c08"
+  }
+ ]
+}

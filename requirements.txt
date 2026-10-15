@@ -1,0 +1,4 @@
+# Lower bounds. Developed and tested with: numpy 2.4.4, pandas 3.0.2, cryptography 46.0.6 (Python 3.12).
+numpy>=2.0
+pandas>=2.0
+cryptography>=42.0
